@@ -16,5 +16,4 @@ Welcome to the Anamorphic-Lens-Photo-Restoration-Tool wiki!
 - [使用教程](Usage)
 - [版本更新日志](Changelog)
 - [技术架构说明](Architecture)
-- [开发者模式](Development)
 - [许可证](License)
